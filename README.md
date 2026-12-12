@@ -1,6 +1,6 @@
 # POLICY BOUND SERVICE AGENT
 
-TThis is a policy-bound support agent that extracts key information from customer messages, evaluates deterministic system rules for decision-making, and returns valid JSON as a post-call receipt
+This is a policy-bound support agent that extracts key information from customer messages, evaluates deterministic system rules for decision-making, and returns valid JSON as a post-call receipt
 
 ## Tech Stack & Libraries
 **Language:** Python 3
